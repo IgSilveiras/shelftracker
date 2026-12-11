@@ -3,6 +3,7 @@
 .completed  { --color: darkslateblue; }
 .paused     { --color: rgb(150, 71, 42); }
 .abandoned  { --color: rgb(128, 10, 34); }
+.played     { --color: rgb(122, 46, 108); }
 
 .stateBadge {
     display: inline-flex;

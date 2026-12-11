@@ -55,7 +55,7 @@ service cloud.firestore {
                 && d.keys().hasAll(['id', 'name', 'playState', 'order'])
                 && d.id == gameId
                 && d.name is string && d.name.size() > 0 && d.name.size() <= 200
-                && d.playState in ['planToPlay', 'playing', 'completed', 'paused', 'abandoned']
+                && d.playState in ['planToPlay', 'playing', 'completed', 'paused', 'abandoned', 'played']
                 && d.order is number
                 && optUrl(d, 'thumbnail')
                 && optNumber(d, 'release', 0, 2100)

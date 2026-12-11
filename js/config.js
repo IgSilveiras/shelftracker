@@ -4,6 +4,7 @@ export const STATUS_CONFIG = {
     completed:  { icon: "ti-check",       labelKey: "status.completed",     className: "completed" },
     paused:     { icon: "ti-player-pause",labelKey: "status.paused",        className: "paused" },
     abandoned:  { icon: "ti-x",           labelKey: "status.abandoned",     className: "abandoned" },
+    played:     { icon: "ti-history",     labelKey: "status.played",        className: "played" },
 };
 
 export const INTENSITY_CONFIG = {

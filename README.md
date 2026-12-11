@@ -8,7 +8,7 @@ A video game tracker to log what you're playing, what you've already played and 
 
 ## Features
 
-- **Play states:** plan to play, playing, completed, paused and abandoned, with modifiers for casual or tryhard play and for 100% completion.
+- **Play states:** plan to play, playing, completed, paused, abandoned, and played (for games you played on the past without necesarilly completing or abandoning them) with modifiers for casual or tryhard play and for 100% completion.
 - **Game details:** rating, hours played, start and finish dates, platform, difficulty, revisit chance and a review.
 - **Filters and sorting:** filter by state or favorites, and sort by rating, playtime or name.
 - **Two views:** grid and list.
