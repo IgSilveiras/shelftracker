@@ -1,10 +1,10 @@
 export const STATUS_CONFIG = {
     planToPlay: { icon: "ti-bookmark",    labelKey: "status.planToPlay",    className: "planToPlay" },
     playing:    { icon: "ti-player-play", labelKey: "status.playing",       className: "playing" },
+    played:     { icon: "ti-history",     labelKey: "status.played",        className: "played" },
     completed:  { icon: "ti-check",       labelKey: "status.completed",     className: "completed" },
     paused:     { icon: "ti-player-pause",labelKey: "status.paused",        className: "paused" },
     abandoned:  { icon: "ti-x",           labelKey: "status.abandoned",     className: "abandoned" },
-    played:     { icon: "ti-history",     labelKey: "status.played",        className: "played" },
 };
 
 export const INTENSITY_CONFIG = {
